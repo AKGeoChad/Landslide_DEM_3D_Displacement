@@ -1,0 +1,12 @@
+name: landslide_dem_v2
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.11
+  - gdal>=3.8
+  - numpy>=1.26
+  - scipy>=1.11
+  - matplotlib>=3.8
+  - pip
+  - pip:
+      - opencv-python-headless>=4.8

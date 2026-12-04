@@ -1,0 +1,10 @@
+# Local survey data, model outputs and generated configurations
+data/
+outputs/
+project*_settings.py
+projects/
+
+# Python caches and temporary synthetic test workspaces
+__pycache__/
+*.py[cod]
+test_tmp_*/
