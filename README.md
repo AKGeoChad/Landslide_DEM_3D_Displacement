@@ -6,7 +6,7 @@ Designed for geologists and GIS users working with repeat LiDAR or structure-fro
 
 Tested against 2D modeling tools like ImGRAFT or pycorr_iceflow and validated with manual tracked features on numerous DEMs. 
 
-**Project design:** Chad Hults, Geologist, Earth Science Alliance. Version 2 was developed with OpenAI Codex assistance.
+**Project design:** Chad Hults, Geologist, Earth Science Alliance. Version 2 was developed with OpenAI Codex GPT Astra 6 assistance.
 
 ## Code
 
